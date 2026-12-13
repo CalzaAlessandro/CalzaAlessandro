@@ -39,4 +39,4 @@ modeling methods between biological and materials systems.
 | [anionize-protein](https://github.com/CalzaAlessandro/anionize-protein) | Accessibility-guided protein amine succinylation with Amber, OpenMM and GROMACS export | Released [`v1.0.0`](https://github.com/CalzaAlessandro/anionize-protein/releases/tag/v1.0.0) · [README](https://github.com/CalzaAlessandro/anionize-protein/blob/main/README.md) |
 | [go-surface-workbench](https://github.com/CalzaAlessandro/go-surface-workbench) | Explicit-connectivity graphene oxide generation, functionalization and parameterization | Active development · [Validation status](https://github.com/CalzaAlessandro/go-surface-workbench/blob/main/VALIDATION.md) |
 
-<sub>Software tools are in active development; new parameters, charges and topologies are preliminary.</sub>
+<sub>Repositories marked <em>Active development</em> contain preliminary code, parameters, and topologies.</sub>
